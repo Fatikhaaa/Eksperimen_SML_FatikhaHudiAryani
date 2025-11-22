@@ -2,7 +2,7 @@ name: Run Preprocessing
 
 on:
   push:
-    branches: [ "preprocessing" ]
+    branches: [ "main" ]
   workflow_dispatch:   # Bisa dijalankan manual dari GitHub
 
 jobs:
